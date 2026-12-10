@@ -4,11 +4,11 @@
   --color-surface: #ffffff;
   --color-text: #1f2a2e;
   --color-muted: #5b6b70;
-  --color-accent: #1d6f73;
+  --color-accent: #2457d6;
   --color-accent-text: #ffffff;
   --radius: 12px;
   --space: 24px;
-  --font: "Inter", system-ui, -apple-system, sans-serif;
+  --font: "Figtree", system-ui, -apple-system, sans-serif;
 }
 
 * { box-sizing: border-box; }
