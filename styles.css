@@ -8,7 +8,7 @@
   --color-accent-text: #ffffff;
   --radius: 12px;
   --space: 24px;
-  --font: "Inter", system-ui, -apple-system, sans-serif;
+  --font: "Figtree", system-ui, -apple-system, sans-serif;
 }
 
 * { box-sizing: border-box; }
